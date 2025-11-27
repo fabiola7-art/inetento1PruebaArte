@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Good & Proper News</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">GOOD & PROPER</a>
+      <nav class="nav-desktop">
+        <a href="#">SHOP</a>
+        <a href="#">WHOLESALE</a>
+        <a href="#">BLOG</a>
+        <a href="#">ABOUT</a>
+      </nav>
+      <div class="header__right">
+        <a href="#">ACCOUNT</a>
+        <a href="#">CART (0)</a>
+      </div>
+      <button class="menu-toggle" aria-label="Menú">Menu</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1 class="hero__title">GOOD & PROPER NEWS</h1>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter-section">
+    <div class="container">
+      <form class="newsletter-form">
+        <input type="email" placeholder="Your email address" required />
+        <button type="submit">Right Arrow</button>
+      </form>
+      <p class="newsletter-text">Stay in the loop – sign up to our mailing list</p>
+    </div>
+  </section>
+
+  <!-- ARTÍCULOS -->
+  <section class="articles container">
+    <div class="articles__grid">
+      <article class="article-card article-card--left">
+        <a href="#" class="article-card__img">
+          <img src="https://m.media-amazon.com/images/I/61Nam-heEqL._AC_UL320_.jpg" alt="Hojicha Panna Cotta">
+        </a>
+        <div class="article-card__content">
+          <time datetime="2023-10-12">October 12, 2023</time>
+          <h2><a href="#">How to make Hojicha Panna Cotta with boozy prunes</a></h2>
+        </div>
+      </article>
+
+      <article class="article-card article-card--right">
+        <a href="#" class="article-card__img">
+          <img src="https://m.media-amazon.com/images/I/81JkQwuUXDL._AC_UL640_QL65_.jpg">
+        </a>
+        <div class="article-card__content">
+          <time datetime="2023-08-09">August 9, 2023</time>
+          <h2><a href="#">How to make a Jasmine Arnold Palmer</a></h2>
+        </div>
+      </article>
+    </div>
+
+    <div class="pagination">
+      <span class="current">1</span>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__column">
+        <h3 class="footer__logo">GOOD & PROPER</h3>
+        <p class="footer__address">
+          Good & Proper Tea Co.<br>
+          Unit 4, 2-10 Ossory Rd<br>
+          London SE1 5AN<br>
+          United Kingdom
+        </p>
+      </div>
+      <div class="footer__column">
+        <h4>Shop</h4>
+        <ul><li><a href="#">Tea</a></li><li><a href="#">Teaware</a></li><li><a href="#">Gift Cards</a></li><li><a href="#">Wholesale</a></li></ul>
+      </div>
+      <div class="footer__column">
+        <h4>Company</h4>
+        <ul><li><a href="#">About</a></li><li><a href="#">Stockists</a></li><li><a href="#">Press</a></li><li><a href="#">Contact</a></li></ul>
+      </div>
+      <div class="footer__column">
+        <h4>Follow</h4>
+        <div class="footer__social">
+          <a href="#">Instagram</a>
+          <a href="#">Twitter</a>
+          <a href="#">Facebook</a>
+        </div>
+        <p class="footer__copy">© 2025 Good & Proper Tea</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MENÚ MÓVIL -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-menu__close">×</button>
+    <nav class="mobile-menu__nav">
+      <a href="#">SHOP</a>
+      <a href="#">WHOLESALE</a>
+      <a href="#">BLOG</a>
+      <a href="#">ABOUT</a>
+      <a href="#">ACCOUNT</a>
+      <a href="#">CART (0)</a>
+    </nav>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

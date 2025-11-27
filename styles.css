@@ -1,0 +1,107 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: 'Inter', sans-serif; color: #111; background: #fff; }
+a { text-decoration: none; color: inherit; }
+.container { max-width: 1400px; margin: 0 auto; padding: 0 40px; }
+
+/* HEADER */
+.header { position: fixed; top: 0; left: 0; right: 0; background: #fff; border-bottom: 1px solid #eee; z-index: 1000; }
+.header__inner { display: flex; align-items: center; justify-content: space-between; height: 80px; }
+.logo { font-size: 26px; font-weight: 900; letter-spacing: 3px; }
+.nav-desktop { display: none; gap: 40px; font-size: 13px; font-weight: 600; text-transform: uppercase; }
+.header__right { display: none; gap: 30px; font-size: 13px; text-transform: uppercase; }
+.menu-toggle { background: none; border: none; font-size: 32px; cursor: pointer; }
+
+/* HERO */
+.hero {
+  position: relative;
+  height: 100vh;
+  min-height: 720px;
+  background: url('https://www.shutterstock.com/image-illustration/oil-paints-expressive-strokes-on-260nw-2124267062.jpg') center/cover no-repeat;
+}
+.hero::before { content: ''; position: absolute; inset: 0; background: rgba(0,0,0,0.55); }
+.hero__title {
+  position: absolute;
+  top: 90px; left: 40px;
+  color: #fff;
+  font-size: clamp(52px, 10vw, 110px);
+  font-weight: 900;
+  letter-spacing: 6px;
+  text-transform: uppercase;
+}
+
+/* NEWSLETTER */
+.newsletter-section { padding: 160px 0; text-align: center; background: #fff; }
+.newsletter-form {
+  display: flex; max-width: 540px; margin: 0 auto 30px auto;
+  border: 3px solid #000; border-radius: 6px; overflow: hidden;
+}
+.newsletter-form input { flex: 1; padding: 22px; border: none; font-size: 17px; }
+.newsletter-form button { background: #000; color: #fff; padding: 0 44px; font-size: 30px; cursor: pointer; }
+.newsletter-text { font-size: 18px; font-weight: 500; }
+
+/* ARTÍCULOS - IMÁGENES FULL WIDTH Y MUY ALTAS */
+.articles { padding-bottom: 380px; background: #fff; }
+.articles__grid { display: grid; grid-template-columns: 1fr; gap: 220px; }
+
+/* Cada imagen ocupa 100vw y está pegada a los bordes */
+.article-card__img-full {
+  width: 100vw;
+  margin-left: 0%;
+  transform: translateX(-50%);
+  overflow: hidden;
+}
+.article-card__img-full img {
+  width: 100%;
+  height: 110vh;           /* ← súper altas */
+  object-fit: cover;
+  display: block;
+  left:0px;
+}
+
+/* Textos debajo, centrados y con padding normal */
+.article-card__content {
+  padding-top: 50px;
+  text-align: center;
+}
+.article-card__content time {
+  display: block;
+  font-size: 13px;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-bottom: 14px;
+}
+.article-card__content h2 {
+  font-size: 38px;
+  font-weight: 600;
+  line-height: 1.2;
+  max-width: 800px;
+  margin: 0 auto;
+}
+.article-card__content h2 a:hover { text-decoration: underline; }
+
+/* Primer artículo sube mucho más arriba */
+.article-card--first { margin-top: -200px; }
+
+/* Paginación y footer */
+.pagination { text-align: center; margin: 120px 0 200px; }
+.pagination .current { padding: 14px 28px; background: #f5f5f5; font-weight: 600; border-radius: 4px; }
+
+.footer { background: #111; color: #ccc; padding: 140px 40px 80px; }
+.footer__inner { display: grid; grid-template-columns: repeat(4, 1fr); gap: 60px; max-width: 1400px; margin: 0 auto; }
+.footer__logo { font-size: 30px; font-weight: 900; letter-spacing: 3px; color: #fff; }
+.footer__address, .footer ul li a { font-size: 14px; color: #999; line-height: 1.9; }
+.footer h4 { font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 1.5px; color: #fff; margin-bottom: 24px; }
+.footer__social { display: flex; gap: 36px; font-size: 28px; margin: 40px 0; }
+.footer__copy { font-size: 13px; color: #666; }
+
+/* RESPONSIVE */
+@media (min-width: 768px) {
+  .articles__grid { grid-template-columns: 1fr 1fr; gap: 140px; }
+  .article-card--first { margin-top: -120px; }
+  .article-card__content { text-align: left; padding-top: 70px; }
+  .article-card__content h2 { margin: 0; }
+  .nav-desktop, .header__right { display: flex; }
+  .menu-toggle { display: none; }
+}
